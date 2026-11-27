@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>G-Business Immo · Appartements neufs à la Gombe, Kinshasa</title>
+<meta name="description" content="Appartements neufs haut de gamme à la Gombe : 2, 3 et 4 chambres, location meublée courte durée. Visite sur place ou en vidéo. 75A avenue Ngongo Lutete.">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --pierre:#e4e5e2; --pierre-2:#d6d8d4; --blanc:#fafaf8; --anthra:#1f2226; --anthra-2:#4a4e55;
+  --chene:#a88763; --chene-clair:#d9c6ae; --led:#f0b429;
+  --font:"Archivo", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:var(--chene) var(--pierre)}
+body{margin:0;background:var(--pierre);color:var(--anthra);font:400 1.0625rem/1.6 var(--font);-webkit-font-smoothing:antialiased}
+::selection{background:var(--led);color:var(--anthra)}
+:focus-visible{outline:2px solid var(--anthra);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+
+.demo{background:var(--anthra);color:#c9c4bb;font-size:.8125rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:#fff;font-weight:600}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:1.2rem clamp(1.25rem,4vw,3.5rem);border-bottom:1px solid var(--pierre-2)}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:baseline;gap:.35rem}
+.logo b{display:inline-grid;place-items:center;width:2rem;height:2rem;border:2px solid var(--anthra);font-size:1.05rem;align-self:center}
+.logo span{font-weight:500;color:var(--anthra-2)}
+.top nav{display:flex;gap:1.6rem;align-items:center;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-decoration-color:var(--led);text-decoration-thickness:2px;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--anthra);color:var(--blanc);text-decoration:none;font-weight:700;padding:.8rem 1.2rem;border:0;cursor:pointer;font-family:var(--font);font-size:1rem;transition:background .2s}
+.btn:hover{background:#000}
+.btn svg{width:18px;height:18px}
+.top nav .show-sm{display:none}
+@media (max-width:700px){.top nav .show-sm{display:inline}.top nav .hide-sm{display:none}.top .btn{padding:.65rem 1rem}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,5vw,4.5rem);padding:clamp(2.5rem,6vw,5rem) clamp(1.25rem,4vw,3.5rem);align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}
+.hero .lede{margin-top:1.3rem;max-width:36ch;font-size:1.15rem;color:var(--anthra-2)}
+.hero .ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;align-items:center}
+.hero .ctas .link{font-weight:700;text-decoration:underline;text-decoration-color:var(--led);text-decoration-thickness:2px;text-underline-offset:6px}
+.specs{display:flex;gap:2rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid #c9ccc7;flex-wrap:wrap}
+.specs div{font-size:.9rem;color:var(--anthra-2)}
+.specs strong{display:block;font-size:1.5rem;color:var(--anthra);letter-spacing:-.02em}
+/* LED cove frame */
+.cove{position:relative;padding:18px 18px 0 0}
+.cove::before{content:"";position:absolute;top:0;right:0;width:calc(100% - 46px);height:calc(100% - 46px);border-top:3px solid var(--led);border-right:3px solid var(--led);pointer-events:none}
+.cove img{width:100%;aspect-ratio:4/3;object-fit:cover;position:relative}
+.cove figcaption{margin-top:.7rem;font-size:.85rem;color:var(--anthra-2)}
+@media (max-width:880px){.hero{grid-template-columns:1fr}.cove{order:-1}}
+
+/* visite pièce par pièce */
+.tour{background:var(--anthra);color:#e9e5de;padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3.5rem)}
+.tour h2{font-size:clamp(2.2rem,4.4vw,3.6rem);color:var(--blanc)}
+.tour .intro{margin-top:.8rem;color:#bdb7ad;max-width:48ch}
+.tour-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.5rem,4vw,3.5rem);margin-top:2.5rem;align-items:start}
+.plan{width:100%;height:auto;display:block}
+.plan .room{fill:#2a2e33;stroke:#6b6f76;stroke-width:1.5;cursor:pointer;transition:fill .35s cubic-bezier(.22,1,.36,1)}
+.plan .room:hover{fill:#353a40}
+.plan .room[aria-pressed="true"]{fill:#3a3427;stroke:var(--led);stroke-width:2.5}
+.plan .room:focus-visible{outline:none;stroke:#fff;stroke-width:3}
+.plan text{fill:#d9d3c9;font:600 13px var(--font);pointer-events:none}
+.plan .wall{fill:none;stroke:#9a9ea5;stroke-width:4}
+.plan-note{font-size:.82rem;color:#9e988e;margin-top:.7rem}
+.viewer{position:relative}
+.viewer .frame{position:relative;aspect-ratio:4/3;overflow:hidden;background:#15171a}
+.viewer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.viewer img.incoming{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.22,1,.36,1)}
+.viewer img.incoming.on{clip-path:inset(0 0 0 0)}
+.viewer h3{margin-top:1.2rem;font-size:1.6rem;color:var(--blanc);letter-spacing:-.02em}
+.viewer p{margin-top:.35rem;color:#c9c3b9;max-width:52ch}
+.rooms-sm{display:none;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+.rooms-sm button{background:#2a2e33;color:#e9e5de;border:1.5px solid #4c5158;padding:.5rem .85rem;font:600 .92rem var(--font);cursor:pointer}
+.rooms-sm button[aria-pressed="true"]{border-color:var(--led);background:#3a3427}
+@media (max-width:880px){.tour-grid{grid-template-columns:1fr}.plan-wrap{display:none}.rooms-sm{display:flex}}
+
+/* offres */
+.offres{padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(2rem,5vw,4rem)}
+.offres h2{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.offres table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.offres th,.offres td{text-align:left;padding:1.1rem .5rem 1.1rem 0;border-bottom:1px solid #c6c9c4;vertical-align:top}
+.offres thead th{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--anthra-2);font-weight:700;border-bottom:2px solid var(--anthra)}
+.offres tbody th{font-weight:700;font-size:1.1rem;width:38%}
+.offres td{color:var(--anthra-2)}
+.offres td strong{color:var(--anthra)}
+@media (max-width:760px){.offres{grid-template-columns:1fr}}
+
+/* visite form */
+.visite{background:var(--blanc);padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);border-top:3px solid var(--led)}
+.visite h2{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.visite .side p{margin-top:1rem;color:var(--anthra-2);max-width:40ch}
+.visite address{font-style:normal;margin-top:2rem;line-height:1.8}
+.visite address a{font-weight:700;text-decoration:none}
+.visite address a:hover{text-decoration:underline;text-underline-offset:4px}
+form .q{margin-bottom:1.3rem}
+form .q>span{display:block;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--anthra-2);margin-bottom:.55rem}
+.seg{display:flex;flex-wrap:wrap;border:1.5px solid var(--anthra)}
+.seg label{flex:1 1 auto;position:relative}
+.seg input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.seg span{display:block;text-align:center;padding:.75rem .8rem;font-weight:600;border-right:1.5px solid var(--anthra);transition:background .2s,color .2s}
+.seg label:last-child span{border-right:0}
+.seg input:checked+span{background:var(--anthra);color:var(--blanc)}
+.seg input:focus-visible+span{outline:2px solid var(--led);outline-offset:-4px}
+form input[type=text],form input[type=date]{width:100%;font:500 1rem var(--font);padding:.8rem .9rem;border:1.5px solid #bfc2bd;background:#fff;color:var(--anthra)}
+form input:focus{outline:none;border-color:var(--anthra)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form .btn{width:100%;justify-content:center;padding:1.05rem;font-size:1.05rem}
+@media (max-width:760px){.visite{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+
+footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--anthra-2);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid #c6c9c4}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration proposée à G-Business Immo · non officielle · réalisée par <b>Kitoko DevWork</b></div>
+
+<header class="top">
+  <a class="logo" href="#"><b>G</b>Business<span>Immo</span></a>
+  <nav aria-label="Navigation principale">
+    <a class="hide-sm" href="#visite-virtuelle">Visiter</a>
+    <a class="hide-sm" href="#offres">Nos offres</a>
+    <a class="btn" href="#rdv"><span class="hide-sm">Planifier une visite</span><span class="show-sm">Visite</span></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="t-hero">
+  <div>
+    <h1 id="t-hero">Le neuf haut de gamme, au cœur de la Gombe.</h1>
+    <p class="lede">Appartements de 2 à 4 chambres, livrés finis : plafonds lumineux, cuisines équipées, rangements sur mesure.</p>
+    <div class="ctas">
+      <a class="btn" href="#rdv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Planifier une visite</a>
+      <a class="link" href="#visite-virtuelle">Faire le tour de l'appartement</a>
+    </div>
+    <div class="specs">
+      <div><strong>229 – 277 m²</strong>surfaces proposées</div>
+      <div><strong>2 · 3 · 4</strong>chambres</div>
+      <div><strong>18 000</strong>abonnés Facebook</div>
+    </div>
+  </div>
+  <figure class="cove">
+    <img src="img/sejour-marbre.webp" width="784" height="588" alt="Salle à manger avec table en marbre blanc sous un plafond à éclairage indirect doré">
+    <figcaption>Salle à manger, appartement neuf à la Gombe · photo G-Business Immo</figcaption>
+  </figure>
+</section>
+
+<section class="tour" id="visite-virtuelle" aria-labelledby="t-tour">
+  <h2 id="t-tour">Entrez, faites le tour.</h2>
+  <p class="intro">Choisissez une pièce : la photo réelle s'affiche.</p>
+  <div class="tour-grid">
+    <div class="plan-wrap">
+      <svg class="plan" viewBox="0 0 420 360" role="group" aria-label="Plan indicatif de l'appartement">
+        <rect class="wall" x="6" y="6" width="408" height="348"/>
+        <g class="room" data-room="salon" tabindex="0" role="button" aria-pressed="true" aria-label="Séjour"><rect x="10" y="10" width="230" height="170"/></g>
+        <g class="room" data-room="sejour-marbre" tabindex="0" role="button" aria-pressed="false" aria-label="Salle à manger"><rect x="10" y="184" width="230" height="166"/></g>
+        <g class="room" data-room="cuisine" tabindex="0" role="button" aria-pressed="false" aria-label="Cuisine"><rect x="244" y="10" width="166" height="110"/></g>
+        <g class="room" data-room="bibliotheque" tabindex="0" role="button" aria-pressed="false" aria-label="Bureau et bibliothèque"><rect x="244" y="124" width="166" height="70"/></g>
+        <g class="room" data-room="chambre-vue" tabindex="0" role="button" aria-pressed="false" aria-label="Chambre principale"><rect x="244" y="198" width="166" height="92"/></g>
+        <g class="room" data-room="dressing" tabindex="0" role="button" aria-pressed="false" aria-label="Dressing"><rect x="244" y="294" width="166" height="56"/></g>
+        <text x="26" y="36">Séjour</text><text x="26" y="210">Salle à manger</text><text x="260" y="36">Cuisine</text><text x="260" y="150">Bureau</text><text x="260" y="224">Chambre</text><text x="260" y="318">Dressing</text>
+      </svg>
+      <p class="plan-note">Plan indicatif, pour la navigation. Plans réels sur demande.</p>
+    </div>
+    <div class="viewer">
+      <div class="frame" id="frame"><img id="photo" src="img/salon.webp" width="784" height="588" alt="Séjour avec plafond à éclairage indirect doré"></div>
+      <div class="rooms-sm" role="group" aria-label="Pièces"></div>
+      <h3 id="room-name">Séjour</h3>
+      <p id="room-text">Grand volume, plafond à éclairage indirect et baies vitrées ouvrant sur le balcon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="offres" id="offres" aria-labelledby="t-off">
+  <h2 id="t-off">Ce que nous proposons</h2>
+  <table>
+    <thead><tr><th scope="col">Offre</th><th scope="col">Le détail</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Appartements neufs</th><td><strong>2, 3 et 4 chambres</strong>, de 229 à 277 m², vue sur le fleuve Congo et la ville.</td></tr>
+      <tr><th scope="row">Location meublée</th><td>Séjours courte durée <strong>à partir de 250 $ la nuit</strong>, pour missions et visites familiales.</td></tr>
+      <tr><th scope="row">Propriétés de prestige</th><td>Villas avec <strong>piscine et paillote</strong>, en vente ou en location.</td></tr>
+      <tr><th scope="row">Investissement</th><td>Biens déjà loués, qui génèrent des <strong>revenus mensuels</strong>.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="visite" id="rdv" aria-labelledby="t-rdv">
+  <div class="side">
+    <h2 id="t-rdv">Visitez sur place, ou en vidéo depuis l'étranger.</h2>
+    <p>Vous êtes dans la diaspora ? On vous fait visiter en direct sur WhatsApp, pièce par pièce.</p>
+    <address>
+      75A, avenue Ngongo Lutete, Gombe, Kinshasa<br>
+      <a href="https://wa.me/243899350134" target="_blank" rel="noopener">+243 899 350 134</a> · <a href="tel:+243825077738">+243 825 077 738</a><br>
+      <a href="https://www.instagram.com/g_business_immo/" target="_blank" rel="noopener">@g_business_immo</a>
+    </address>
+  </div>
+  <form id="form-rdv">
+    <div class="q"><span id="l-type">Je cherche</span>
+      <div class="seg" role="radiogroup" aria-labelledby="l-type">
+        <label><input type="radio" name="type" value="un appartement 2 chambres"><span>2 ch.</span></label>
+        <label><input type="radio" name="type" value="un appartement 3 chambres" checked><span>3 ch.</span></label>
+        <label><input type="radio" name="type" value="un appartement 4 chambres"><span>4 ch.</span></label>
+        <label><input type="radio" name="type" value="une location meublée courte durée"><span>Meublé</span></label>
+      </div>
+    </div>
+    <div class="q"><span id="l-mode">Visite</span>
+      <div class="seg" role="radiogroup" aria-labelledby="l-mode">
+        <label><input type="radio" name="mode" value="sur place" checked><span>Sur place</span></label>
+        <label><input type="radio" name="mode" value="en vidéo WhatsApp"><span>En vidéo</span></label>
+      </div>
+    </div>
+    <div class="two">
+      <label class="q"><span>Votre nom</span><input type="text" name="nom" autocomplete="name" placeholder="Ex. Patrick Mbuyi"></label>
+      <label class="q"><span>Date souhaitée</span><input type="date" name="date"></label>
+    </div>
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Demander ma visite sur WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span>© G-Business Immo · Real estate agency in Kinshasa, DRC</span>
+  <span>Maquette par Kitoko DevWork · photos issues de la page Facebook de G-Business Immo</span>
+</footer>
+
+<script>
+(function(){
+  const ROOMS={
+    'salon':['Séjour','Grand volume, plafond à éclairage indirect et baies vitrées ouvrant sur le balcon.','Séjour avec plafond à éclairage indirect doré'],
+    'sejour-marbre':['Salle à manger','Table en marbre blanc sous un double plafond lumineux, climatisation intégrée.','Salle à manger avec grande table en marbre blanc'],
+    'cuisine':['Cuisine','Cuisine équipée en L : four et micro-ondes encastrés, plan de travail clair, façades bois.','Cuisine équipée en L avec fours encastrés et façades bois'],
+    'bibliotheque':['Bureau','Bibliothèque et bureau en bois sur mesure, ouverts sur le couloir.','Bibliothèque et bureau en bois intégrés'],
+    'chambre-vue':['Chambre principale','Accès balcon et vue sur les immeubles de la Gombe.','Chambre avec porte-fenêtre sur balcon et vue sur la ville'],
+    'dressing':['Dressing','Rangements toute hauteur en bois clair, poignées noires, climatisation.','Mur de placards toute hauteur en bois clair']
+  };
+  const frame=document.getElementById('frame'), nameEl=document.getElementById('room-name'), textEl=document.getElementById('room-text');
+  const rooms=[...document.querySelectorAll('.plan .room')], sm=document.querySelector('.rooms-sm');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  Object.keys(ROOMS).forEach(k=>{const b=document.createElement('button');b.type='button';b.dataset.room=k;b.textContent=ROOMS[k][0];b.setAttribute('aria-pressed',k==='salon');sm.appendChild(b)});
+  let current='salon';
+  function show(k){
+    if(k===current) return; current=k;
+    document.querySelectorAll('[data-room]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.room===k?'true':'false'));
+    const [n,t,alt]=ROOMS[k];
+    const img=new Image(); img.src='img/'+k+'.webp'; img.alt=alt; img.width=784; img.height=588;
+    if(!reduce) img.className='incoming';
+    img.onload=()=>{frame.appendChild(img); requestAnimationFrame(()=>requestAnimationFrame(()=>img.classList.add('on')));
+      setTimeout(()=>{[...frame.querySelectorAll('img')].slice(0,-1).forEach(o=>o.remove())},reduce?0:950)};
+    nameEl.textContent=n; textEl.textContent=t;
+  }
+  document.querySelectorAll('[data-room]').forEach(el=>{
+    el.addEventListener('click',()=>show(el.dataset.room));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(el.dataset.room)}});
+  });
+  document.getElementById('form-rdv').addEventListener('submit',e=>{
+    e.preventDefault();const f=e.target;
+    let msg='Bonjour G-Business Immo, je cherche '+f.type.value+' à la Gombe. Je souhaite une visite '+f.mode.value;
+    if(f.date.value) msg+=' le '+new Date(f.date.value+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+    msg+='.'; if(f.nom.value.trim()) msg+=' Mon nom : '+f.nom.value.trim()+'.';
+    window.open('https://wa.me/243899350134?text='+encodeURIComponent(msg),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Firenze · Pâtisserie & Bar · Gombe, Kinshasa</title>
+<meta name="description" content="Gâteaux d'anniversaire, number cakes et pièces montées faits main par Firenze, 62 avenue Tabu Ley, Gombe. Commande sur WhatsApp.">
+<link rel="preload" href="../fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Shrikhand";src:url(../fonts/shrikhand.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Figtree";src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --framboise:#a8123a; --framboise-deep:#7d0b2a; --rose:#f9d2dc; --rose-soft:#fde8ee;
+  --choco:#2b1410; --choco-soft:#5a3a33; --or:#c9932f; --lait:#fffafb;
+  --radius:14px;
+  --display:"Shrikhand", "Georgia", serif;
+  --body:"Figtree", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--choco);background:var(--rose-soft);font-size:1.0625rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--framboise);color:var(--lait)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.02;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+
+/* demo strip */
+.demo{background:var(--choco);color:#f3dfe4;font-size:.8125rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:#fff;font-weight:600}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.1rem clamp(1.25rem,4vw,3.5rem);background:var(--framboise);color:var(--lait)}
+.brand{font-family:var(--display);font-size:2rem;text-decoration:none;line-height:1}
+.brand small{display:block;font-family:var(--body);font-size:.75rem;font-weight:500;opacity:.85;margin-top:.2rem;letter-spacing:.02em}
+.top nav{display:flex;gap:1.5rem;align-items:center;font-weight:600;font-size:.95rem}
+.top nav a{text-decoration:none;opacity:.9}
+.top nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.wa{display:inline-flex;align-items:center;gap:.5rem;background:var(--lait);color:var(--framboise);padding:.6rem 1rem;border-radius:999px;text-decoration:none;font-weight:700}
+.wa svg{width:18px;height:18px}
+@media (max-width:720px){.top nav .hide-sm{display:none}}
+
+/* hero */
+.hero{background:var(--framboise);color:var(--lait);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.5rem,4vw,4rem);padding:clamp(1.5rem,4vw,3rem) clamp(1.25rem,4vw,3.5rem) 0;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.6rem);color:var(--lait)}
+.hero h1 em{font-style:normal;color:var(--rose)}
+.hero .lede{max-width:34ch;margin-top:1.1rem;font-size:1.15rem;color:#ffe3ea}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin:1.3rem 0 .4rem;font-weight:600;font-size:.95rem;color:#ffd6df}
+.facts span{display:inline-flex;align-items:center;gap:.4rem}
+.facts svg{width:16px;height:16px}
+
+/* order ticket */
+.ticket{margin:1.6rem 0 clamp(2rem,5vw,3.5rem);background:var(--lait);color:var(--choco);border-radius:var(--radius);padding:1.4rem 1.4rem 1.2rem;box-shadow:0 18px 40px -18px rgba(43,20,16,.55);max-width:560px;position:relative}
+.ticket::before{content:"";position:absolute;left:0;right:0;top:-9px;height:18px;background:radial-gradient(circle at 9px 0,transparent 8px,var(--lait) 8.5px) 0 0/18px 18px repeat-x}
+.ticket h2{font-size:1.65rem;color:var(--framboise)}
+.ticket .hint{font-size:.9rem;color:var(--choco-soft);margin-top:.2rem}
+.field{margin-top:1rem}
+.field>span{display:block;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--choco-soft);margin-bottom:.45rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{appearance:none;border:1.5px solid #e9b9c6;background:#fff;color:var(--choco);font:600 .95rem var(--body);padding:.5rem .85rem;border-radius:999px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chip:hover{border-color:var(--framboise)}
+.chip[aria-pressed="true"]{background:var(--framboise);border-color:var(--framboise);color:var(--lait)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.ticket input{width:100%;font:500 1rem var(--body);color:var(--choco);border:1.5px solid #e9b9c6;border-radius:10px;padding:.65rem .75rem;background:#fff}
+.ticket input:focus{border-color:var(--framboise);outline:none;box-shadow:0 0 0 3px rgba(168,18,58,.18)}
+.send{margin-top:1.2rem;width:100%;display:flex;align-items:center;justify-content:center;gap:.6rem;border:0;border-radius:12px;background:var(--framboise);color:var(--lait);font:700 1.05rem var(--body);padding:1rem;cursor:pointer;transition:background .2s,transform .15s}
+.send:hover{background:var(--framboise-deep)}
+.send:active{transform:translateY(1px)}
+.send svg{width:20px;height:20px}
+.summary{margin-top:.75rem;font-size:.88rem;color:var(--choco-soft);min-height:1.3em}
+
+/* hero cake */
+.cake{position:relative;align-self:end;justify-self:center;width:min(100%,470px)}
+.cake img{width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:50% 0;border-radius:220px 220px 0 0;box-shadow:0 -10px 60px -20px rgba(0,0,0,.35)}
+.tag{position:absolute;left:-1.5rem;top:18%;background:#fff;border:3px solid #d61f2c;border-radius:10px;padding:.55rem .9rem .6rem;color:#d61f2c;transform-origin:top center;transform:rotate(-6deg);box-shadow:0 10px 24px -12px rgba(0,0,0,.4);animation:swing 2.4s cubic-bezier(.22,1,.36,1) both}
+.tag strong{display:block;font-family:var(--display);font-size:1.35rem;line-height:1}
+.tag small{display:block;font-weight:600;font-size:.78rem;color:var(--choco)}
+.tag::before{content:"";position:absolute;left:50%;top:-34px;width:2px;height:34px;background:#d61f2c}
+@keyframes swing{0%{transform:rotate(14deg)}35%{transform:rotate(-12deg)}60%{transform:rotate(4deg)}80%{transform:rotate(-8deg)}100%{transform:rotate(-6deg)}}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding-bottom:0}
+  .cake{order:2;width:min(100%,420px)}
+  .ticket{order:3;margin-top:0}
+  .tag{left:.5rem}
+}
+
+/* vitrine */
+.vitrine{padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.vitrine header{padding:0 clamp(1.25rem,4vw,3.5rem);display:flex;justify-content:space-between;align-items:end;gap:1.5rem;flex-wrap:wrap}
+.vitrine h2{font-size:clamp(2.3rem,4.6vw,3.8rem);color:var(--framboise)}
+.vitrine header p{max-width:38ch;color:var(--choco-soft)}
+.shelf{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2rem clamp(1.25rem,4vw,3.5rem) 1.5rem;scrollbar-color:var(--framboise) var(--rose)}
+.shelf::-webkit-scrollbar{height:8px}.shelf::-webkit-scrollbar-thumb{background:var(--framboise);border-radius:8px}.shelf::-webkit-scrollbar-track{background:var(--rose);border-radius:8px}
+.piece{flex:0 0 auto;scroll-snap-align:start;width:clamp(240px,26vw,330px);position:relative}
+.piece:nth-child(even){margin-top:2.5rem}
+.piece img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radius)}
+.piece .label{margin:-1.6rem .9rem 0;position:relative;background:#fff;border:2.5px solid #d61f2c;border-radius:10px;padding:.7rem .85rem}
+.piece .label h3{font-size:1.25rem;color:#b3121f}
+.piece .label p{font-size:.92rem;color:var(--choco-soft);margin-top:.15rem}
+.same{margin-top:.6rem;appearance:none;background:none;border:0;padding:0;font:700 .92rem var(--body);color:var(--framboise);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.same:hover{color:var(--framboise-deep)}
+
+/* bar band */
+.band{background:var(--choco);color:#f6e3e7;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.band img{width:100%;height:100%;max-height:620px;object-fit:cover;object-position:50% 20%;min-height:340px}
+.band .txt{padding:clamp(2rem,6vw,4.5rem) clamp(1.25rem,4vw,3.5rem);display:flex;flex-direction:column;justify-content:center;gap:1.1rem}
+.band h2{font-size:clamp(2.2rem,4.2vw,3.4rem);color:var(--rose)}
+.band p{max-width:42ch;color:#ead3d8}
+.band .lingala{font-family:var(--display);font-size:1.4rem;color:var(--or)}
+@media (max-width:760px){.band{grid-template-columns:1fr}}
+
+/* visit */
+.visit{padding:clamp(3rem,7vw,5rem) clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:start}
+.visit h2{font-size:clamp(2.2rem,4.4vw,3.6rem);color:var(--framboise)}
+.visit address{font-style:normal;font-size:1.2rem;margin-top:1rem;font-weight:600}
+.visit .lines{display:grid;gap:.9rem;font-size:1.05rem}
+.visit .lines a{font-weight:700;color:var(--framboise);text-decoration:none}
+.visit .lines a:hover{text-decoration:underline;text-underline-offset:4px}
+.visit .lines div{border-bottom:1.5px dashed #e7b3c1;padding-bottom:.8rem}
+.visit .lines small{display:block;color:var(--choco-soft);font-size:.85rem}
+.maplink{display:inline-block;margin-top:1.2rem;font-weight:700;color:var(--choco)}
+@media (max-width:760px){.visit{grid-template-columns:1fr}}
+
+footer{background:var(--framboise-deep);color:#f6cbd6;font-size:.88rem;padding:1.4rem clamp(1.25rem,4vw,3.5rem);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration proposée à Firenze · non officielle · réalisée par <b>Kitoko DevWork</b></div>
+
+<header class="top">
+  <a class="brand" href="#">Firenze<small>Pâtisserie · Bar · Gombe</small></a>
+  <nav aria-label="Navigation principale">
+    <a class="hide-sm" href="#vitrine">Nos gâteaux</a>
+    <a class="hide-sm" href="#visite">Nous trouver</a>
+    <a class="wa" href="https://wa.me/243974486567" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8 8 0 0 1-3.9-3.4c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.1 4.5c1.9.8 2.6.9 3.6.7a3 3 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="t-hero">
+  <div>
+    <h1 id="t-hero">Le gâteau de votre fête, <em>fait main</em> à la Gombe.</h1>
+    <p class="lede">Anniversaires, mariages, number cakes : dites-nous l'occasion, on s'occupe du reste.</p>
+    <p class="facts">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>62, av. Tabu Ley (ex-Tombalbaye)</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg>58 000 fans sur Facebook</span>
+    </p>
+
+    <form class="ticket" id="commande" aria-labelledby="t-cmd">
+      <h2 id="t-cmd">Composez votre commande</h2>
+      <p class="hint">Elle part directement chez Firenze, sur WhatsApp.</p>
+      <div class="field">
+        <span id="l-occ">Occasion</span>
+        <div class="chips" role="group" aria-labelledby="l-occ" data-name="occasion">
+          <button type="button" class="chip" aria-pressed="true">Anniversaire</button>
+          <button type="button" class="chip" aria-pressed="false">Mariage</button>
+          <button type="button" class="chip" aria-pressed="false">Number cake</button>
+          <button type="button" class="chip" aria-pressed="false">Baptême</button>
+          <button type="button" class="chip" aria-pressed="false">Entreprise</button>
+        </div>
+      </div>
+      <div class="field">
+        <span id="l-parts">Nombre de parts</span>
+        <div class="chips" role="group" aria-labelledby="l-parts" data-name="parts">
+          <button type="button" class="chip" aria-pressed="false">8</button>
+          <button type="button" class="chip" aria-pressed="true">15</button>
+          <button type="button" class="chip" aria-pressed="false">25</button>
+          <button type="button" class="chip" aria-pressed="false">40</button>
+          <button type="button" class="chip" aria-pressed="false">Plus de 50</button>
+        </div>
+      </div>
+      <div class="row2">
+        <label class="field"><span>Pour le</span><input type="date" name="date"></label>
+        <label class="field"><span>Écrit sur le gâteau</span><input type="text" name="texte" placeholder="Joyeux 30 ans Grâce" maxlength="40"></label>
+      </div>
+      <button class="send" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Envoyer ma commande</button>
+      <p class="summary" id="summary" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <figure class="cake">
+    <img src="img/number-cake.webp" width="784" height="962" alt="Number cake en forme de lettre, garni de roses en crème rose et orange et de fraises, réalisé par Firenze">
+    <figcaption class="tag"><strong>Firenze</strong><small>Number cake fruits rouges</small></figcaption>
+  </figure>
+</section>
+
+<section class="vitrine" id="vitrine" aria-labelledby="t-vit">
+  <header>
+    <h2 id="t-vit">Sortis de notre atelier</h2>
+    <p>Chaque gâteau est fait à la commande. Choisissez un modèle, on l'adapte à votre fête.</p>
+  </header>
+  <div class="shelf" tabindex="0" aria-label="Gâteaux réalisés par Firenze, défilement horizontal">
+    <article class="piece">
+      <img src="img/piece-montee.webp" width="784" height="1058" alt="Gâteau à deux étages blanc décoré de fleurs violettes et d'un médaillon doré aux initiales des mariés">
+      <div class="label"><h3>Pièce montée</h3><p>Deux étages, fleurs et médaillon aux initiales.</p><button class="same" data-occ="Mariage" data-model="Pièce montée à étages">Je veux le même</button></div>
+    </article>
+    <article class="piece">
+      <img src="img/gateau-50ans.webp" width="784" height="875" alt="Drip cake rose poudré, couronne de crème et inscription Hello 50th">
+      <div class="label"><h3>Drip cake</h3><p>Rose poudré, coulis doré, couronne de crème.</p><button class="same" data-occ="Anniversaire" data-model="Drip cake rose poudré">Je veux le même</button></div>
+    </article>
+    <article class="piece">
+      <img src="img/gateau-anniversaire.webp" width="784" height="956" alt="Gâteau en forme de lettre M bordé de crème rose, décoré de fruits et de papillons">
+      <div class="label"><h3>Gâteau lettre</h3><p>L'initiale de votre star, bordée de crème.</p><button class="same" data-occ="Anniversaire" data-model="Gâteau lettre">Je veux le même</button></div>
+    </article>
+    <article class="piece">
+      <img src="img/gateau-chocolat.webp" width="784" height="1334" alt="Gâteau haut vert sauge et blanc, garni de chocolats et de pralinés dorés">
+      <div class="label"><h3>Haut & chocolat</h3><p>Bicolore, chocolats et pralinés sur le dessus.</p><button class="same" data-occ="Anniversaire" data-model="Gâteau haut bicolore chocolat">Je veux le même</button></div>
+    </article>
+    <article class="piece">
+      <img src="img/number-cake.webp" width="784" height="962" alt="Number cake garni de roses en crème et de fraises">
+      <div class="label"><h3>Number cake</h3><p>Le chiffre ou la lettre, roses et fraises.</p><button class="same" data-occ="Number cake" data-model="Number cake fruits rouges">Je veux le même</button></div>
+    </article>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="t-bar">
+  <img src="img/gateau-50ans.webp" width="784" height="875" alt="">
+  <div class="txt">
+    <p class="lingala">Boyei malamu.</p>
+    <h2 id="t-bar">Une pâtisserie, et un bar.</h2>
+    <p>Passez avenue Tabu Ley pour une douceur, un café ou un verre. Et récupérez votre gâteau sur place, le jour de la fête.</p>
+  </div>
+</section>
+
+<section class="visit" id="visite" aria-labelledby="t-visit">
+  <div>
+    <h2 id="t-visit">Nous trouver</h2>
+    <address>62, avenue Tabu Ley (ex-Tombalbaye)<br>Gombe, Kinshasa</address>
+    <a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Firenze+P%C3%A2tisserie+62+avenue+Tombalbaye+Kinshasa" target="_blank" rel="noopener">Ouvrir l'itinéraire dans Google Maps</a>
+  </div>
+  <div class="lines">
+    <div><small>Commandes WhatsApp</small><a href="https://wa.me/243974486567" target="_blank" rel="noopener">+243 974 486 567</a></div>
+    <div><small>Téléphone</small><a href="tel:+243999920009">+243 999 920 009</a></div>
+    <div><small>Facebook</small><a href="https://www.facebook.com/firenzepatisserie243" target="_blank" rel="noopener">Firenze : Pâtisserie / Bar Kinshasa</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>© Firenze Pâtisserie & Bar · Kinshasa</span>
+  <span>Maquette par Kitoko DevWork · photos issues de la page Facebook de Firenze</span>
+</footer>
+
+<script>
+(function(){
+  const WA='243974486567';
+  const form=document.getElementById('commande');
+  const summary=document.getElementById('summary');
+  let model='';
+  form.querySelectorAll('.chips').forEach(group=>{
+    group.addEventListener('click',e=>{
+      const b=e.target.closest('.chip'); if(!b) return;
+      group.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b?'true':'false'));
+      update();
+    });
+  });
+  function pick(name){const b=form.querySelector('[data-name="'+name+'"] [aria-pressed="true"]');return b?b.textContent.trim():''}
+  function dateFr(v){if(!v) return '';const d=new Date(v+'T12:00');return d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}
+  function message(){
+    const parts=[ 'Mbote Firenze ! Je voudrais commander un gâteau.',
+      'Occasion : '+pick('occasion'), 'Parts : '+pick('parts') ];
+    if(model) parts.push('Modèle : '+model);
+    const d=dateFr(form.date.value); if(d) parts.push('Pour le : '+d);
+    if(form.texte.value.trim()) parts.push('Inscription : « '+form.texte.value.trim()+' »');
+    return parts.join('\n');
+  }
+  function update(){
+    const d=dateFr(form.date.value);
+    summary.textContent=pick('occasion')+' · '+pick('parts')+' parts'+(model?' · '+model:'')+(d?' · '+d:'');
+  }
+  form.addEventListener('input',update);
+  form.addEventListener('submit',e=>{e.preventDefault();window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(message()),'_blank','noopener')});
+  document.querySelectorAll('.same').forEach(b=>b.addEventListener('click',()=>{
+    model=b.dataset.model;
+    form.querySelectorAll('[data-name="occasion"] .chip').forEach(c=>c.setAttribute('aria-pressed',c.textContent.trim()===b.dataset.occ?'true':'false'));
+    update();
+    form.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+    setTimeout(()=>form.querySelector('input[name=date]').focus({preventScroll:true}),500);
+  }));
+  update();
+})();
+</script>
+</body>
+</html>

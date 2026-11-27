@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Le Palais · Restaurant, jardin-terrasse & sushi bar · Kinshasa</title>
+<meta name="description" content="Saveurs libanaises, japonaises et italiennes dans un jardin sous les palmiers, au bord de la piscine. 7, avenue Colonel de l'OUA, Ngaliema. Réservation WhatsApp.">
+<link rel="preload" href="../fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Young Serif";src:url(../fonts/young-serif.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Albert Sans";src:url(../fonts/albert-sans.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --nuit:#0f2a22; --nuit-2:#143429; --palme:#1d4a3a; --bassin:#bfe3e0; --bassin-2:#e3f3f1;
+  --laiton:#c99a3c; --laiton-clair:#e2bd6e; --blanc:#fbfbf8; --texte:#d9e7e2; --texte-2:#a9c3ba;
+  --display:"Young Serif", Georgia, serif; --body:"Albert Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nuit);color:var(--texte);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+::selection{background:var(--laiton);color:var(--nuit)}
+:focus-visible{outline:2px solid var(--laiton-clair);outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.08;color:var(--blanc);text-wrap:balance;letter-spacing:-.015em}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+html{scrollbar-color:var(--palme) var(--nuit)}
+
+.demo{background:#0a1d17;color:var(--texte-2);font-size:.8125rem;text-align:center;padding:.45rem 1rem}
+.demo b{color:var(--blanc);font-weight:600}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:1.2rem clamp(1.25rem,4vw,3.5rem)}
+.top nav{display:flex;gap:1.75rem;font-weight:500;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--texte)}
+.top nav a:hover{color:var(--laiton-clair)}
+.call{color:var(--laiton-clair)!important;font-weight:700}
+@media (max-width:640px){.top nav .hide-sm{display:none}}
+.mark{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.mark img{width:40px}
+.mark span{font-family:var(--display);font-size:1.45rem;color:var(--blanc)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,5vw,4.5rem);padding:clamp(1rem,3vw,2.5rem) clamp(1.25rem,4vw,3.5rem) clamp(2.5rem,5vw,4rem);align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.4vw,4.75rem)}
+.hero h1 span{color:var(--bassin)}
+.hero .lede{max-width:40ch;margin-top:1.25rem;font-size:1.15rem;color:var(--texte)}
+.three{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.three span{border:1px solid #2f5e4d;border-radius:999px;padding:.35rem .9rem;font-size:.92rem;color:var(--bassin-2)}
+.hero-photos{display:block;gap:.75rem;margin-top:2rem;max-width:560px}
+.hero-photos img{border-radius:12px;aspect-ratio:784/280;object-fit:cover;width:100%}
+
+/* reservation */
+.resa{background:var(--bassin);color:var(--nuit);border-radius:18px;padding:clamp(1.25rem,3vw,1.9rem);box-shadow:0 24px 60px -24px rgba(0,0,0,.6)}
+.resa h2{color:var(--nuit);font-size:clamp(1.7rem,2.6vw,2.2rem)}
+.resa .sub{color:#2c5248;margin-top:.25rem;font-size:.98rem}
+.grp{margin-top:1.15rem;border:0;padding:0}
+.grp legend,.grp>span{font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#2c5248;margin-bottom:.5rem;padding:0;display:block}
+.opts{display:flex;flex-wrap:wrap;gap:.45rem}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opt span{display:block;padding:.55rem .9rem;border-radius:10px;background:var(--bassin-2);border:1.5px solid #9fcfca;font-weight:600;font-size:.95rem;transition:background .25s cubic-bezier(.22,1,.36,1),color .25s,border-color .25s}
+.opt input:hover+span{border-color:var(--nuit)}
+.opt input:checked+span{background:var(--nuit);color:var(--blanc);border-color:var(--nuit)}
+.opt input:focus-visible+span{outline:2px solid var(--nuit);outline-offset:2px}
+.zone .opt span{display:flex;flex-direction:column;gap:.1rem;min-width:8.5rem}
+.zone .opt small{font-weight:500;font-size:.8rem;opacity:.75}
+.count{display:flex;align-items:center;gap:.6rem}
+.count button{width:42px;height:42px;border-radius:10px;border:1.5px solid #9fcfca;background:var(--bassin-2);font:700 1.25rem var(--body);color:var(--nuit);cursor:pointer}
+.count button:hover{border-color:var(--nuit)}
+.count output{min-width:3.5rem;text-align:center;font-weight:700;font-size:1.15rem}
+.book{margin-top:1.4rem;width:100%;border:0;border-radius:12px;background:var(--nuit);color:var(--blanc);font:700 1.05rem var(--body);padding:1rem;cursor:pointer;display:flex;justify-content:center;align-items:center;gap:.6rem;transition:background .2s}
+.book:hover{background:var(--palme)}
+.book svg{width:20px;height:20px}
+.resa .alt{margin-top:.8rem;font-size:.9rem;color:#2c5248;text-align:center}
+.resa .alt a{font-weight:700}
+@media (max-width:920px){.hero{grid-template-columns:1fr}.hero-photos{max-width:none}}
+
+/* table vue du dessus */
+.table{padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3.5rem);background:var(--nuit-2)}
+.table-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.25rem}
+.table h2{font-size:clamp(2.2rem,4.4vw,3.6rem);max-width:14ch}
+.table-head p{max-width:40ch;color:var(--texte-2)}
+.spread{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(90px,9vw,130px);gap:clamp(.6rem,1.2vw,1rem)}
+.spread figure{margin:0;position:relative;overflow:hidden;border-radius:14px}
+.spread img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.spread figure:hover img{transform:scale(1.04)}
+.spread figcaption{position:absolute;left:.8rem;bottom:.8rem;background:rgba(15,42,34,.82);color:var(--blanc);padding:.35rem .7rem;border-radius:8px;font-size:.9rem;font-weight:600}
+.a{grid-column:1/5;grid-row:span 4}.b{grid-column:5/9;grid-row:span 2}.c{grid-column:9/13;grid-row:span 4}.d{grid-column:5/9;grid-row:span 2}
+@media (max-width:760px){.spread{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.a,.c{grid-column:span 1;grid-row:span 2}.b,.d{grid-column:span 2;grid-row:span 1}}
+
+/* cuisines */
+.cuisines{padding:clamp(3rem,7vw,5.5rem) clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem)}
+.cuisines h2{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.cuisines ul{list-style:none;margin:0;padding:0}
+.cuisines li{display:grid;grid-template-columns:minmax(7.5rem,.5fr) 1fr;gap:1.5rem;padding:1.4rem 0;border-top:1px solid #2a5546;align-items:baseline}
+.cuisines li:last-child{border-bottom:1px solid #2a5546}
+.cuisines li strong{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--laiton-clair)}
+.cuisines li p{color:var(--texte)}
+@media (max-width:760px){.cuisines{grid-template-columns:1fr}.cuisines li{grid-template-columns:1fr;gap:.3rem}}
+
+/* jardin */
+.jardin{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--palme)}
+.jardin .photos{display:grid}
+.jardin .photos img{width:100%;object-fit:cover}
+.jardin .photos img:last-child{height:100%}
+.jardin .txt{padding:clamp(2.5rem,6vw,5rem) clamp(1.25rem,4vw,3.5rem);display:flex;flex-direction:column;justify-content:center;gap:1.2rem}
+.jardin h2{font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.jardin p{max-width:42ch}
+.jardin dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.25rem;margin:.5rem 0 0}
+.jardin dt{color:var(--laiton-clair);font-weight:700}
+.jardin dd{margin:0}
+@media (max-width:760px){.jardin{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding:clamp(3rem,7vw,5rem) clamp(1.25rem,4vw,3.5rem);display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;border-top:1px solid #234c3e}
+.contact h2{font-size:1.6rem;margin-bottom:.8rem}
+.contact p,.contact a{color:var(--texte)}
+.contact a{font-weight:600;text-decoration:none;color:var(--bassin)}
+.contact a:hover{text-decoration:underline;text-underline-offset:4px}
+.contact .num{display:block;font-size:1.2rem;margin-top:.2rem}
+@media (max-width:760px){.contact{grid-template-columns:1fr}}
+
+footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--texte-2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:#0a1d17}
+
+.reveal{transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.js .reveal.pending{opacity:0;transform:translateY(18px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.js .reveal.pending{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette de démonstration proposée au Palais · non officielle · réalisée par <b>Kitoko DevWork</b></div>
+
+<header class="top">
+  <a class="mark" href="#"><img src="img/chef-blanc.png" width="279" height="186" alt=""><span>Le Palais</span></a>
+  <nav aria-label="Navigation principale">
+    <a class="hide-sm" href="#table">La carte</a>
+    <a class="hide-sm" href="#jardin">Le jardin</a>
+    <a class="call" href="tel:+243899111111">0899 111 111</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="t-hero">
+  <div>
+    <h1 id="t-hero">Liban, Japon, Italie. <span>Sous les palmiers de l'OUA.</span></h1>
+    <p class="lede">Mezzés, sushis et grillades servis au jardin, au bord de la piscine. À Ngaliema, la table des belles soirées.</p>
+    <div class="three" aria-label="Nos cuisines"><span>Cuisine libanaise</span><span>Sushi bar</span><span>Cuisine italienne</span><span>Chicha</span></div>
+    <div class="hero-photos"><img src="img/palmiers.webp" width="784" height="280" alt="Les palmiers qui entourent le jardin du Palais"></div>
+  </div>
+
+  <form class="resa" id="resa" aria-labelledby="t-resa">
+    <h2 id="t-resa">Votre table</h2>
+    <p class="sub">On confirme par WhatsApp, en quelques minutes.</p>
+
+    <fieldset class="grp"><legend>Quand</legend>
+      <div class="opts" id="jours"></div>
+    </fieldset>
+    <fieldset class="grp"><legend>Heure</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="heure" value="12h30"><span>12h30</span></label>
+        <label class="opt"><input type="radio" name="heure" value="13h30"><span>13h30</span></label>
+        <label class="opt"><input type="radio" name="heure" value="19h30"><span>19h30</span></label>
+        <label class="opt"><input type="radio" name="heure" value="20h30" checked><span>20h30</span></label>
+        <label class="opt"><input type="radio" name="heure" value="21h30"><span>21h30</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="grp zone"><legend>Où</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="zone" value="au jardin" checked><span>Jardin<small>sous les palmiers</small></span></label>
+        <label class="opt"><input type="radio" name="zone" value="au bord de la piscine"><span>Piscine<small>au bord de l'eau</small></span></label>
+        <label class="opt"><input type="radio" name="zone" value="en salle"><span>En salle<small>au calme</small></span></label>
+      </div>
+    </fieldset>
+    <div class="grp"><span id="l-pers">Personnes</span>
+      <div class="count" role="group" aria-labelledby="l-pers">
+        <button type="button" data-d="-1" aria-label="Une personne de moins">−</button>
+        <output id="pers" aria-live="polite">2</output>
+        <button type="button" data-d="1" aria-label="Une personne de plus">+</button>
+      </div>
+    </div>
+    <button class="book" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Réserver sur WhatsApp</button>
+    <p class="alt">Ou appelez les réservations : <a href="tel:+243899111111">0899 111 111</a></p>
+  </form>
+</section>
+
+<section class="table" id="table" aria-labelledby="t-table">
+  <div class="table-head reveal">
+    <h2 id="t-table">Ce qu'on pose sur la table</h2>
+    <p>Des assiettes à partager, et les classiques du grill. La carte complète vous attend sur place.</p>
+  </div>
+  <div class="spread">
+    <figure class="a reveal"><img src="img/houmous.webp" width="784" height="981" alt="Houmous maison à l'huile d'olive, pois chiches et paprika, avec du pain libanais"><figcaption>Houmous maison</figcaption></figure>
+    <figure class="b reveal"><img src="img/chawarma.webp" width="784" height="591" alt="Chawarma bœuf et poulet servi avec frites, tomates et oignons persillés"><figcaption>Chawarma mixte</figcaption></figure>
+    <figure class="c reveal"><img src="img/grill.webp" width="784" height="981" alt="Poulet grillé à la libanaise, frites, sauce à l'ail et cornichons, servi au jardin"><figcaption>Poulet grillé, sauce à l'ail</figcaption></figure>
+    <figure class="d reveal"><img src="img/mezzes.webp" width="784" height="551" alt="Assortiment de mezzés chauds dans des bols blancs"><figcaption>Mezzés à partager</figcaption></figure>
+  </div>
+</section>
+
+<section class="cuisines" aria-labelledby="t-cui">
+  <h2 id="t-cui" class="reveal">Trois cuisines, une seule adresse</h2>
+  <ul>
+    <li class="reveal"><strong>Liban</strong><p>Mezzés froids et chauds, chawarma, grillades. Le cœur de la maison.</p></li>
+    <li class="reveal"><strong>Japon</strong><p>Le sushi bar : makis et sushis préparés à la commande.</p></li>
+    <li class="reveal"><strong>Italie</strong><p>Pizzas et pâtes, pour toutes les envies de la tablée.</p></li>
+  </ul>
+</section>
+
+<section class="jardin" id="jardin" aria-labelledby="t-jar">
+  <div class="photos">
+        <img src="img/terrasse.webp" width="784" height="421" alt="Coin chicha sur le gazon du jardin-terrasse">
+  </div>
+  <div class="txt reveal">
+    <h2 id="t-jar">Le jardin, la piscine, la chicha.</h2>
+    <p>Un dîner en amoureux, un anniversaire ou un grand match entre amis : le jardin du Palais s'adapte à votre soirée.</p>
+    <dl>
+      <dt>Matchs</dt><dd>Les grandes affiches retransmises au jardin.</dd>
+      <dt>Chicha</dt><dd>Servie au jardin-terrasse.</dd>
+      <dt>Livraison</dt><dd>Commandez sur WhatsApp, on livre chez vous.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="contact" aria-label="Coordonnées">
+  <div>
+    <h2>Adresse</h2>
+    <p>7, avenue Colonel de l'OUA<br>Ngaliema, Kinshasa</p>
+    <p style="margin-top:.8rem"><a href="https://www.google.com/maps/search/?api=1&query=Le+Palais+Restaurant+7+avenue+Colonel+OUA+Kinshasa" target="_blank" rel="noopener">Itinéraire Google Maps</a></p>
+  </div>
+  <div>
+    <h2>Réservations</h2>
+    <a class="num" href="tel:+243899111111">+243 899 111 111</a>
+    <a class="num" href="mailto:lepalaisrestaurant@gmail.com" style="font-size:1rem">lepalaisrestaurant@gmail.com</a>
+  </div>
+  <div>
+    <h2>WhatsApp & livraison</h2>
+    <a class="num" href="https://wa.me/243900343434" target="_blank" rel="noopener">+243 900 343 434</a>
+    <a class="num" href="https://wa.me/243903033333" target="_blank" rel="noopener">+243 903 033 333</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>© Le Palais Restaurant · Kinshasa</span>
+  <span>Maquette par Kitoko DevWork · photos issues de la page Facebook du Palais</span>
+</footer>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  const WA='243900343434';
+  const jours=document.getElementById('jours');
+  const now=new Date();
+  const fmt=d=>d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric'});
+  const labels=['Ce soir','Demain'];
+  for(let i=0;i<5;i++){
+    const d=new Date(now);d.setDate(now.getDate()+i);
+    const full=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+    const l=document.createElement('label');l.className='opt';
+    l.innerHTML='<input type="radio" name="jour"'+(i===0?' checked':'')+'><span></span>';
+    l.querySelector('input').value=(i===0?"aujourd'hui, ":i===1?'demain, ':'')+full;
+    l.querySelector('span').textContent=labels[i]||fmt(d);
+    jours.appendChild(l);
+  }
+  let pers=2;const out=document.getElementById('pers');
+  document.querySelectorAll('.count button').forEach(b=>b.addEventListener('click',()=>{pers=Math.min(30,Math.max(1,pers+ +b.dataset.d));out.textContent=pers}));
+  document.getElementById('resa').addEventListener('submit',e=>{
+    e.preventDefault();const f=e.target;
+    const msg='Mbote Le Palais ! Je souhaite réserver une table pour '+pers+' personne'+(pers>1?'s':'')+', '+f.jour.value+' à '+f.heure.value+', '+f.zone.value+'.';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  });
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.remove('pending');io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pending');io.observe(el)}});
+  }
+})();
+</script>
+</body>
+</html>
