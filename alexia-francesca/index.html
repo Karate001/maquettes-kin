@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#111111">
+<title>Alexia Francesca · The Beauty Bar · Gombe, Kinshasa</title>
+<meta name="description" content="Silk press, extensions AFX, ongles, maquillage et soins, avenue Haut-Commandement à la Gombe. Réservez votre créneau sur WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alexia Francesca · Réservez votre moment beauté">
+<meta property="og:description" content="Cheveux, extensions AFX, ongles et maquillage à la Gombe. Réservation WhatsApp.">
+<meta property="og:image" content="https://maquettes-kin.onrender.com/alexia-francesca/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://maquettes-kin.onrender.com/alexia-francesca/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="img/balayage.webp" as="image">
+<link rel="preload" href="../fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Gloock";src:url(../fonts/gloock.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#ffffff;--ink:#111111;--ink-2:#5d5853;--brand:#111111;--brand-ink:#111111;--nude:#c9ae8c;--soft:#f6f2ee;--line:#e7e0d9;--display:'Gloock',Georgia,serif;--body:'Jost',system-ui,sans-serif;--dw:400;--dls:-.01em;--r-img:200px 200px 18px 18px;--r-card:18px;--r-btn:999px;--r-chip:999px;--pad:1.25rem;--bar:76px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+::selection{background:var(--brand);color:#fff}
+:focus-visible{outline:2px solid var(--focus,var(--brand));outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw,700);margin:0;line-height:1.06;color:var(--ink-h,var(--ink));text-wrap:balance;letter-spacing:var(--dls,-.02em)}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+.demo{background:var(--ink);color:var(--bg);font-size:.75rem;text-align:center;padding:.35rem .75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.92}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem var(--pad);position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:saturate(1.3) blur(8px);border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:.55rem;text-decoration:none;min-width:0}
+.mark img{width:auto;height:34px}
+.mark span{font-family:var(--display);font-weight:var(--dw,700);font-size:1.25rem;letter-spacing:var(--dls,-.02em);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top nav{display:flex;gap:1.4rem;align-items:center;font-weight:600;font-size:.95rem;flex:none}
+.top nav .lnk{display:none;text-decoration:none}
+.pill{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border-radius:999px;background:var(--soft);color:var(--brand-ink,var(--ink));text-decoration:none;font-weight:700;font-size:.9rem;white-space:nowrap}
+.pill svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:0;border-radius:var(--r-btn,14px);background:var(--brand);color:var(--on-brand,#fff);font:700 1.02rem var(--body);padding:.95rem 1.25rem;text-decoration:none;cursor:pointer;transition:filter .2s,background .2s}
+.btn:hover{filter:brightness(.9)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.soft{background:transparent;color:var(--ink);border:1.5px solid var(--line-2,var(--line))}
+.btn.soft:hover{background:var(--soft);filter:none}
+.pad{padding:2.5rem var(--pad)}
+.h2{font-size:clamp(1.9rem,7.2vw,3.1rem)}
+.sub{color:var(--ink-2);margin-top:.4rem;max-width:44ch}
+.hero{padding:var(--pad) var(--pad) 2.2rem}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:min(54svh,540px);object-fit:cover;border-radius:var(--r-img,20px)}
+.hero h1{font-size:clamp(2.05rem,8.6vw,4.4rem);margin-top:1.1rem}
+.hero .lede{margin-top:.6rem;color:var(--ink-2);max-width:40ch}
+.ctas{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.15rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1rem;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.85rem;color:var(--ink-2)}
+.status{display:inline-flex;align-items:center;gap:.45rem;font-weight:700;font-size:.9rem;margin-top:.9rem}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa3a0}
+.status[data-state=open]::before{background:#1f9d55;box-shadow:0 0 0 4px rgba(31,157,85,.15)}
+.status[data-state=closed]::before{background:#c2410c}
+.rail{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.2rem var(--pad) .4rem;scroll-padding-inline:var(--pad);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 74%;margin:0;scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-img,18px)}
+.rail figcaption{margin-top:.55rem;font-weight:700}
+.rail figcaption small{display:block;font-weight:500;color:var(--ink-2);font-size:.9rem}
+.formwrap{background:var(--soft)}
+.form{margin-top:1.2rem;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-card,18px);padding:1.1rem}
+.grp{border:0;padding:0;margin:0 0 1.1rem;min-width:0}
+.grp legend,.grp>.lab{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.5rem;padding:0;display:block}
+.opts{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;margin-inline:-1.1rem;padding-inline:1.1rem;scroll-snap-type:x proximity}
+.opts::-webkit-scrollbar{display:none}
+.opts.wrap{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0}
+.opt{position:relative;flex:0 0 auto;scroll-snap-align:start}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.opt span{display:block;padding:.65rem .95rem;border-radius:var(--r-chip,12px);background:var(--bg);border:1.5px solid var(--line);font-weight:600;font-size:.97rem;min-height:46px;white-space:nowrap;transition:background .25s cubic-bezier(.22,1,.36,1),color .25s,border-color .25s}
+.opt span small{display:block;font-weight:500;font-size:.78rem;opacity:.8}
+.opt input:checked+span{background:var(--brand);color:var(--on-brand,#fff);border-color:var(--brand)}
+.opt input:focus-visible+span{outline:2px solid var(--focus,var(--brand));outline-offset:2px}
+.opt input:disabled+span{opacity:.4;text-decoration:line-through}
+.field{display:block;margin:0 0 1.1rem}
+.field input,.field select,.field textarea{width:100%;font:500 1rem var(--body);padding:.85rem .9rem;border:1.5px solid var(--line);border-radius:var(--r-chip,12px);background:var(--bg);color:var(--ink);min-height:48px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand)}
+.count{display:flex;align-items:center;gap:.8rem}
+.count button{width:48px;height:48px;border-radius:var(--r-chip,12px);border:1.5px solid var(--line);background:var(--bg);font:700 1.3rem var(--body);color:var(--ink);cursor:pointer}
+.count output{min-width:3rem;text-align:center;font-weight:700;font-size:1.25rem}
+.form .btn{width:100%}
+.form .alt{margin-top:.7rem;font-size:.9rem;color:var(--ink-2);text-align:center}
+.form .alt a{font-weight:700;color:var(--brand-ink,var(--brand))}
+.contact address{font-style:normal;margin-top:.6rem;font-weight:600;font-size:1.06rem}
+.contact address small{display:block;font-weight:500;color:var(--ink-2);font-size:.9rem}
+.map{position:relative;margin:1.2rem 0 0;border-radius:var(--r-card,18px);overflow:hidden;border:1.5px solid var(--line);background:#eef0ee;aspect-ratio:4/3}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-go{position:absolute;left:.7rem;bottom:.7rem;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .95rem;border-radius:12px;background:var(--brand);color:var(--on-brand,#fff);font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.map-go svg{width:16px;height:16px}
+.map-tabs{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:1rem}
+.map-tabs button{font:700 .95rem var(--body);padding:.6rem .95rem;border-radius:var(--r-chip,12px);border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+.map-tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lines{margin-top:1rem}
+.lines a{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--brand-ink,var(--brand))}
+.lines a small{font-weight:600;color:var(--ink-2);font-size:.85rem}
+footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--ink-2);display:grid;gap:.3rem;border-top:1px solid var(--line)}
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.6rem var(--pad) calc(.6rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;gap:.6rem;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.actionbar .btn{flex:1;padding:.85rem}
+.actionbar .sq{flex:0 0 52px;padding:0;background:var(--soft);color:var(--brand-ink,var(--ink))}
+.actionbar.away{transform:translateY(115%)}
+@media (min-width:900px){
+  :root{--pad:clamp(2rem,4vw,3.5rem)}
+  body{padding-bottom:0}
+  .actionbar{display:none}
+  .top nav .lnk{display:inline}
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;padding-block:2.5rem 3.5rem}
+  .hero .txt{order:-1}
+  .hero h1{margin-top:0}
+  .hero figure img{height:min(76vh,680px)}
+  .pad{padding-block:4rem}
+  .split{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}
+  .form{margin-top:0;padding:1.6rem}
+  .opts{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0}
+  .rail{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);overflow:visible}
+  .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .contact .map{aspect-ratio:16/10}
+  footer{display:flex;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.af{display:inline-flex;align-items:center;font:400 1.35rem var(--display);gap:.18rem}
+.af i{width:1px;height:1.2rem;background:currentColor;display:block}
+.mark span{font-size:1.05rem;letter-spacing:.02em}
+.hero figure img{object-position:50% 30%}
+.hero .note{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:999px;padding:.4rem .8rem;font-weight:600;font-size:.85rem}
+.hero .note b{color:#8a6a3f}
+.hero h1{font-size:clamp(2.2rem,9.4vw,4.8rem)}
+.tabs{display:flex;gap:.4rem;margin-top:1.2rem;overflow-x:auto;scrollbar-width:none}
+.tabs button{font:600 1rem var(--body);padding:.65rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:46px;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel{margin-top:1.2rem}
+.panel[hidden]{display:none}
+.panel .pic{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.panel .pic img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:120px 120px 14px 14px}
+.panel ul{list-style:none;margin:1.1rem 0 0;padding:0}
+.panel li{display:flex;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line);font-weight:600}
+.panel li span{color:var(--ink-2);font-weight:400;text-align:right}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1.2rem;margin-top:1rem;font-size:.98rem}
+.hrs dt{font-weight:600}.hrs dd{margin:0;color:var(--ink-2)}
+@media (min-width:900px){
+ .carte-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}
+ .panel{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;margin-top:0}
+ .panel[hidden]{display:none}
+ .panel ul{margin-top:0}
+}
+</style>
+</head>
+<body>
+<div class="demo">Maquette Kitoko DevWork pour Alexia Francesca · non officielle</div>
+<header class="top">
+  <a class="mark" href="#"><b class="af" aria-hidden="true">A<i></i>F</b><span>Alexia Francesca</span></a>
+  <nav aria-label="Navigation principale"><a class="lnk" href="#carte">La carte</a><a class="lnk" href="#reserver">Réserver</a><a class="pill" href="https://wa.me/243859805555" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp</a></nav>
+</header>
+<main>
+
+<section class="hero" data-hero aria-labelledby="t-hero">
+  <figure data-hero-media>
+    <img src="img/balayage.webp" width="747" height="1324" fetchpriority="high" alt="Longue chevelure blond miel coiffée, devant le mur au logo AF du salon">
+    <span class="note"><b>5,0/5</b> · 39 avis Salonist</span>
+  </figure>
+  <div class="txt" data-hero-txt>
+    <h1 id="t-hero">Votre moment beauté, à la Gombe.</h1>
+    <p class="lede">Silk press, extensions AFX, ongles et maquillage, dans un salon pensé pour vous.</p>
+    <div class="ctas"><a class="btn" href="#reserver">Réserver mon créneau</a><a class="btn soft" href="#carte">Voir la carte</a></div>
+    <p class="status" id="st" aria-live="polite">Horaires</p>
+  </div>
+</section>
+
+<section class="pad" id="carte" aria-labelledby="t-carte">
+  <div class="carte-in">
+    <div>
+      <h2 class="h2" id="t-carte">La carte beauté</h2>
+      <div class="tabs" role="tablist" aria-label="Catégories">
+        <button role="tab" id="tb-1" aria-controls="pn-1" aria-selected="true">Cheveux</button>
+        <button role="tab" id="tb-2" aria-controls="pn-2" aria-selected="false" tabindex="-1">Ongles</button>
+        <button role="tab" id="tb-3" aria-controls="pn-3" aria-selected="false" tabindex="-1">Visage</button>
+      </div>
+    </div>
+    <div>
+      <div class="panel" role="tabpanel" id="pn-1" aria-labelledby="tb-1">
+        <div class="pic"><img src="img/meches.webp" width="747" height="1325" loading="lazy" alt="Mèches d'extensions AFX présentées devant le logo"><img src="img/tresse.webp" width="747" height="992" loading="lazy" alt="Coiffeuse en train de tresser une cliente"></div>
+        <ul><li>Silk press <span>lissage soyeux</span></li><li>Tissages <span>pose et entretien</span></li><li>Extensions &amp; perruques <span>marque AFX Tensions</span></li><li>Tresses <span>sur rendez-vous</span></li></ul>
+      </div>
+      <div class="panel" role="tabpanel" id="pn-2" aria-labelledby="tb-2" hidden>
+        <div class="pic"><img src="img/ongles-bleu.webp" width="747" height="993" loading="lazy" alt="Ongles laqués bleu électrique devant le logo Alexia Francesca"><img src="img/ongles-rouge.webp" width="747" height="1325" loading="lazy" alt="Ongles nude brillants"></div>
+        <ul><li>Manucure <span>vernis ou semi-permanent</span></li><li>Pose d'ongles <span>sur demande</span></li></ul>
+      </div>
+      <div class="panel" role="tabpanel" id="pn-3" aria-labelledby="tb-3" hidden>
+        <div class="pic"><img src="img/salon.webp" width="747" height="1324" loading="lazy" alt="Intérieur du salon, fauteuils et miroirs"><img src="img/balayage.webp" width="747" height="1324" loading="lazy" alt="Chevelure coiffée devant le logo AF"></div>
+        <ul><li>Maquillage <span>jour, soirée, cérémonie</span></li><li>Soins <span>visage et cheveux</span></li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pad formwrap split" id="reserver" aria-labelledby="t-r">
+  <div>
+    <h2 class="h2" id="t-r">Réserver</h2>
+    <p class="sub">Choisissez, envoyez : Alexia confirme votre créneau sur WhatsApp.</p>
+    <dl class="hrs"><dt>Lundi</dt><dd>9h – 15h</dd><dt>Mardi – samedi</dt><dd>9h – 18h</dd><dt>Dimanche</dt><dd>fermé</dd></dl>
+  </div>
+  <form class="form" id="f">
+    <fieldset class="grp"><legend>Prestations</legend><div class="opts wrap"><label class="opt"><input type="checkbox" name="presta" value="Silk press" checked><span>Silk press</span></label><label class="opt"><input type="checkbox" name="presta" value="Tissage"><span>Tissage</span></label><label class="opt"><input type="checkbox" name="presta" value="Extensions AFX"><span>Extensions AFX</span></label><label class="opt"><input type="checkbox" name="presta" value="Perruque"><span>Perruque</span></label><label class="opt"><input type="checkbox" name="presta" value="Tresses"><span>Tresses</span></label><label class="opt"><input type="checkbox" name="presta" value="Ongles"><span>Ongles</span></label><label class="opt"><input type="checkbox" name="presta" value="Maquillage"><span>Maquillage</span></label><label class="opt"><input type="checkbox" name="presta" value="Soin"><span>Soin</span></label></div></fieldset>
+    <fieldset class="grp"><legend>Jour</legend><div class="opts" id="jours"></div></fieldset>
+    <fieldset class="grp"><legend>Heure</legend><div class="opts" id="heures"></div></fieldset>
+    <label class="field"><span class="lab grp" style="display:block;margin:0 0 .5rem;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)">Votre prénom</span><input name="nom" autocomplete="given-name" placeholder="Ex. Grâce"></label>
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Réserver sur WhatsApp</button>
+  </form>
+</section>
+
+<section class="pad contact" aria-labelledby="t-c">
+  <div>
+    <h2 class="h2" id="t-c">Le salon</h2>
+    <address>4523, avenue Haut-Commandement<br>Gombe, Kinshasa</address>
+    <div class="lines"><a href="https://wa.me/243859805555" target="_blank" rel="noopener"><small>WhatsApp</small>+243 859 805 555</a><a href="https://www.instagram.com/alexiafrancescabeauty/" target="_blank" rel="noopener"><small>Instagram</small>@alexiafrancescabeauty</a></div>
+  </div>
+  <div class="mapbox" data-r><figure class="map"><iframe src="https://maps.google.com/maps?q=4523+avenue+Haut-Commandement%2C+Gombe%2C+Kinshasa&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : Alexia Francesca, avenue Haut-Commandement, Gombe" allowfullscreen></iframe><a class="map-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=4523+avenue+Haut-Commandement%2C+Gombe%2C+Kinshasa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Itinéraire</a></figure></div>
+</section>
+</main>
+<footer>
+  <span>© Alexia Francesca – The Beauty Bar · Kinshasa</span>
+  <span>Maquette Kitoko DevWork · photos de l&#x27;Instagram @alexiafrancescabeauty</span>
+</footer>
+<div class="actionbar" id="actionbar">
+  <a class="btn sq" href="https://wa.me/243859805555" aria-label="Écrire sur WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+  <a class="btn" href="#reserver">Réserver mon créneau</a>
+</div>
+<script src="../js/kit.js"></script>
+<script>
+(function(){
+kit.openStatus(kit.el('#st'),{1:[[540,900]],2:[[540,1080]],3:[[540,1080]],4:[[540,1080]],5:[[540,1080]],6:[[540,1080]]});
+  const tabs=kit.all('[role=tab]');
+  function sel(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;kit.el('#'+x.getAttribute('aria-controls')).hidden=!on});}
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}})});
+  const f=kit.el('#f'), H=kit.el('#heures');
+  kit.days(kit.el('#jours'),{n:6,closed:[0]});
+  const ALL=['9h00','10h30','12h00','13h30','15h00','16h30'];
+  function fill(){const mon=f.querySelector('input[name=jour]:checked').dataset.wd==='1';
+    H.innerHTML=ALL.map((t,i)=>{const off=mon&&i>=4;return '<label class="opt"><input type="radio" name="heure" value="'+t+'"'+(off?' disabled':'')+(i===1?' checked':'')+'><span>'+t+'</span></label>'}).join('')}
+  fill(); kit.el('#jours').addEventListener('change',fill);
+  kit.wa(f,'243859805555',()=>{const p=kit.checked(f,'presta');const n=f.nom.value.trim();
+    return 'Bonjour Alexia Francesca ! Je souhaite réserver : '+(p.length?p.join(', '):'une prestation')+', '+f.jour.value+' à '+f.heure.value+'.'+(n?' Je m\'appelle '+n+'.':'')});
+  kit.bar('#actionbar',['[data-hero] .ctas','#reserver']);
+  kit.mapSwitch(kit.el('.mapbox'));
+})();
+</script>
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/reveal.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e47a0">
+<title>Clinique Dentaire Lisala · Consultation gratuite 7j/7 · Kasa-Vubu</title>
+<meta name="description" content="Consultation gratuite tous les jours de 8h à 16h, même le dimanche. Soins, blanchiment, prothèses et chirurgie dentaire à Kasa-Vubu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clinique Dentaire Lisala · Consultation gratuite">
+<meta property="og:description" content="Tous les jours de 8h à 16h, même le dimanche, à Kasa-Vubu. Rendez-vous WhatsApp.">
+<meta property="og:image" content="https://maquettes-kin.onrender.com/lisala/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://maquettes-kin.onrender.com/lisala/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="img/fauteuil.webp" as="image">
+<link rel="preload" href="../fonts/baloo-2.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Baloo 2";src:url(../fonts/baloo-2.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Mulish";src:url(../fonts/mulish.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--bg:#ffffff;--ink:#0b2552;--ink-2:#4c5d7d;--brand:#0e47a0;--brand-ink:#0e47a0;--rouge:#c8202f;--soft:#eef3fb;--line:#d7e1f1;--display:'Baloo 2',system-ui,sans-serif;--body:'Mulish',system-ui,sans-serif;--dw:800;--dls:-.01em;--r-img:28px;--r-card:24px;--r-btn:16px;--r-chip:14px;--pad:1.25rem;--bar:76px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+::selection{background:var(--brand);color:#fff}
+:focus-visible{outline:2px solid var(--focus,var(--brand));outline-offset:3px;border-radius:4px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--display);font-weight:var(--dw,700);margin:0;line-height:1.06;color:var(--ink-h,var(--ink));text-wrap:balance;letter-spacing:var(--dls,-.02em)}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+.demo{background:var(--ink);color:var(--bg);font-size:.75rem;text-align:center;padding:.35rem .75rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.92}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem var(--pad);position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:saturate(1.3) blur(8px);border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:.55rem;text-decoration:none;min-width:0}
+.mark img{width:auto;height:34px}
+.mark span{font-family:var(--display);font-weight:var(--dw,700);font-size:1.25rem;letter-spacing:var(--dls,-.02em);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top nav{display:flex;gap:1.4rem;align-items:center;font-weight:600;font-size:.95rem;flex:none}
+.top nav .lnk{display:none;text-decoration:none}
+.pill{display:inline-flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border-radius:999px;background:var(--soft);color:var(--brand-ink,var(--ink));text-decoration:none;font-weight:700;font-size:.9rem;white-space:nowrap}
+.pill svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;border:0;border-radius:var(--r-btn,14px);background:var(--brand);color:var(--on-brand,#fff);font:700 1.02rem var(--body);padding:.95rem 1.25rem;text-decoration:none;cursor:pointer;transition:filter .2s,background .2s}
+.btn:hover{filter:brightness(.9)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.soft{background:transparent;color:var(--ink);border:1.5px solid var(--line-2,var(--line))}
+.btn.soft:hover{background:var(--soft);filter:none}
+.pad{padding:2.5rem var(--pad)}
+.h2{font-size:clamp(1.9rem,7.2vw,3.1rem)}
+.sub{color:var(--ink-2);margin-top:.4rem;max-width:44ch}
+.hero{padding:var(--pad) var(--pad) 2.2rem}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:min(54svh,540px);object-fit:cover;border-radius:var(--r-img,20px)}
+.hero h1{font-size:clamp(2.05rem,8.6vw,4.4rem);margin-top:1.1rem}
+.hero .lede{margin-top:.6rem;color:var(--ink-2);max-width:40ch}
+.ctas{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.15rem}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1rem;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.85rem;color:var(--ink-2)}
+.status{display:inline-flex;align-items:center;gap:.45rem;font-weight:700;font-size:.9rem;margin-top:.9rem}
+.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#9aa3a0}
+.status[data-state=open]::before{background:#1f9d55;box-shadow:0 0 0 4px rgba(31,157,85,.15)}
+.status[data-state=closed]::before{background:#c2410c}
+.rail{display:flex;gap:.8rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.2rem var(--pad) .4rem;scroll-padding-inline:var(--pad);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 74%;margin:0;scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-img,18px)}
+.rail figcaption{margin-top:.55rem;font-weight:700}
+.rail figcaption small{display:block;font-weight:500;color:var(--ink-2);font-size:.9rem}
+.formwrap{background:var(--soft)}
+.form{margin-top:1.2rem;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-card,18px);padding:1.1rem}
+.grp{border:0;padding:0;margin:0 0 1.1rem;min-width:0}
+.grp legend,.grp>.lab{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.5rem;padding:0;display:block}
+.opts{display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;margin-inline:-1.1rem;padding-inline:1.1rem;scroll-snap-type:x proximity}
+.opts::-webkit-scrollbar{display:none}
+.opts.wrap{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0}
+.opt{position:relative;flex:0 0 auto;scroll-snap-align:start}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.opt span{display:block;padding:.65rem .95rem;border-radius:var(--r-chip,12px);background:var(--bg);border:1.5px solid var(--line);font-weight:600;font-size:.97rem;min-height:46px;white-space:nowrap;transition:background .25s cubic-bezier(.22,1,.36,1),color .25s,border-color .25s}
+.opt span small{display:block;font-weight:500;font-size:.78rem;opacity:.8}
+.opt input:checked+span{background:var(--brand);color:var(--on-brand,#fff);border-color:var(--brand)}
+.opt input:focus-visible+span{outline:2px solid var(--focus,var(--brand));outline-offset:2px}
+.opt input:disabled+span{opacity:.4;text-decoration:line-through}
+.field{display:block;margin:0 0 1.1rem}
+.field input,.field select,.field textarea{width:100%;font:500 1rem var(--body);padding:.85rem .9rem;border:1.5px solid var(--line);border-radius:var(--r-chip,12px);background:var(--bg);color:var(--ink);min-height:48px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand)}
+.count{display:flex;align-items:center;gap:.8rem}
+.count button{width:48px;height:48px;border-radius:var(--r-chip,12px);border:1.5px solid var(--line);background:var(--bg);font:700 1.3rem var(--body);color:var(--ink);cursor:pointer}
+.count output{min-width:3rem;text-align:center;font-weight:700;font-size:1.25rem}
+.form .btn{width:100%}
+.form .alt{margin-top:.7rem;font-size:.9rem;color:var(--ink-2);text-align:center}
+.form .alt a{font-weight:700;color:var(--brand-ink,var(--brand))}
+.contact address{font-style:normal;margin-top:.6rem;font-weight:600;font-size:1.06rem}
+.contact address small{display:block;font-weight:500;color:var(--ink-2);font-size:.9rem}
+.map{position:relative;margin:1.2rem 0 0;border-radius:var(--r-card,18px);overflow:hidden;border:1.5px solid var(--line);background:#eef0ee;aspect-ratio:4/3}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-go{position:absolute;left:.7rem;bottom:.7rem;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .95rem;border-radius:12px;background:var(--brand);color:var(--on-brand,#fff);font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.map-go svg{width:16px;height:16px}
+.map-tabs{display:flex;gap:.45rem;flex-wrap:wrap;margin-top:1rem}
+.map-tabs button{font:700 .95rem var(--body);padding:.6rem .95rem;border-radius:var(--r-chip,12px);border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+.map-tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lines{margin-top:1rem}
+.lines a{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--brand-ink,var(--brand))}
+.lines a small{font-weight:600;color:var(--ink-2);font-size:.85rem}
+footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--ink-2);display:grid;gap:.3rem;border-top:1px solid var(--line)}
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.6rem var(--pad) calc(.6rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);display:flex;gap:.6rem;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.actionbar .btn{flex:1;padding:.85rem}
+.actionbar .sq{flex:0 0 52px;padding:0;background:var(--soft);color:var(--brand-ink,var(--ink))}
+.actionbar.away{transform:translateY(115%)}
+@media (min-width:900px){
+  :root{--pad:clamp(2rem,4vw,3.5rem)}
+  body{padding-bottom:0}
+  .actionbar{display:none}
+  .top nav .lnk{display:inline}
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center;padding-block:2.5rem 3.5rem}
+  .hero .txt{order:-1}
+  .hero h1{margin-top:0}
+  .hero figure img{height:min(76vh,680px)}
+  .pad{padding-block:4rem}
+  .split{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}
+  .form{margin-top:0;padding:1.6rem}
+  .opts{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0}
+  .rail{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);overflow:visible}
+  .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .contact .map{aspect-ratio:16/10}
+  footer{display:flex;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero figure img{object-position:40% 50%}
+.hero .logo{position:absolute;right:12px;bottom:-26px;width:92px;height:92px;border-radius:50%;background:#fff;padding:4px;box-shadow:0 8px 24px rgba(11,37,82,.18)}
+.hero h1{font-size:clamp(2.3rem,10vw,4.8rem);line-height:.98}
+.hero h1 span{color:var(--rouge)}
+.free{display:inline-block;background:var(--rouge);color:#fff;font-weight:800;border-radius:10px;padding:.15rem .55rem;font-size:.9rem;margin-right:.4rem}
+.sym .opt span{white-space:normal;min-height:56px;display:flex;align-items:center}
+.reco{margin:0 0 1.1rem;padding:.8rem 1rem;border-radius:14px;background:var(--soft);font-weight:600;color:var(--ink)}
+.reco b{color:var(--brand)}
+.soins-list{list-style:none;margin:1.2rem 0 0;padding:0;columns:2;column-gap:1.2rem}
+.soins-list li{break-inside:avoid;padding:.8rem 0;border-bottom:1px solid var(--line);font-weight:700}
+.soins-list small{display:block;font-weight:500;color:var(--ink-2)}
+.quote{background:var(--brand);color:#fff;text-align:center}
+.quote p{font:800 clamp(1.6rem,7vw,2.8rem)/1.08 var(--display);max-width:22ch;margin:0 auto;text-wrap:balance}
+@media (min-width:900px){.soins-in{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}.soins-list{margin-top:0}}
+</style>
+</head>
+<body>
+<div class="demo">Maquette Kitoko DevWork pour la Clinique Dentaire Lisala · non officielle</div>
+<header class="top">
+  <a class="mark" href="#"><img src="img/logo.png" width="818" height="818" alt=""><span>Dentaire Lisala</span></a>
+  <nav aria-label="Navigation principale"><a class="lnk" href="#soins">Soins</a><a class="lnk" href="#rdv">Rendez-vous</a><a class="pill" href="tel:+243819834589"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a></nav>
+</header>
+<main>
+
+<section class="hero" data-hero aria-labelledby="t-hero">
+  <figure data-hero-media>
+    <img src="img/fauteuil.webp" width="784" height="588" fetchpriority="high" alt="Fauteuil dentaire bleu et blanc dans une salle de soins lumineuse">
+    <img class="logo" src="img/logo.png" width="818" height="818" alt="Logo de la Clinique Dentaire Lisala">
+  </figure>
+  <div class="txt" data-hero-txt>
+    <h1 id="t-hero">Consultation gratuite, <span>7 jours sur 7.</span></h1>
+    <p class="lede">Soins, blanchiment, prothèses et chirurgie dentaire à Kasa-Vubu, de 8h à 16h, même le dimanche.</p>
+    <div class="ctas"><a class="btn" href="#rdv">Prendre rendez-vous</a><a class="btn soft" href="#soins">Nos soins</a></div>
+    <p class="status" id="st" aria-live="polite">Horaires</p>
+  </div>
+</section>
+
+<section class="pad formwrap split" id="rdv" aria-labelledby="t-r">
+  <div>
+    <h2 class="h2" id="t-r">Où avez-vous mal ?</h2>
+    <p class="sub"><span class="free">Ofele</span>La première consultation est gratuite. Dites-nous ce qui vous gêne.</p>
+  </div>
+  <form class="form" id="f">
+    <fieldset class="grp sym"><legend>Votre souci</legend><div class="opts wrap"><label class="opt"><input type="radio" name="sym" value="j&#x27;ai mal à une dent" checked><span>J'ai mal à une dent</span></label><label class="opt"><input type="radio" name="sym" value="mes dents sont jaunies"><span>Dents jaunies</span></label><label class="opt"><input type="radio" name="sym" value="j&#x27;ai une dent cassée ou manquante"><span>Dent cassée ou manquante</span></label><label class="opt"><input type="radio" name="sym" value="mes dents sont mal alignées"><span>Dents mal alignées</span></label><label class="opt"><input type="radio" name="sym" value="mes gencives saignent"><span>Gencives qui saignent</span></label><label class="opt"><input type="radio" name="sym" value="je veux juste un contrôle"><span>Juste un contrôle</span></label></div></fieldset>
+    <p class="reco" id="reco" aria-live="polite"></p>
+    <fieldset class="grp"><legend>Jour</legend><div class="opts" id="jours"></div></fieldset>
+    <fieldset class="grp"><legend>Heure</legend><div class="opts"><label class="opt"><input type="radio" name="heure" value="8h00"><span>8h00</span></label><label class="opt"><input type="radio" name="heure" value="9h00" checked><span>9h00</span></label><label class="opt"><input type="radio" name="heure" value="10h00"><span>10h00</span></label><label class="opt"><input type="radio" name="heure" value="11h00"><span>11h00</span></label><label class="opt"><input type="radio" name="heure" value="12h00"><span>12h00</span></label><label class="opt"><input type="radio" name="heure" value="13h00"><span>13h00</span></label><label class="opt"><input type="radio" name="heure" value="14h00"><span>14h00</span></label><label class="opt"><input type="radio" name="heure" value="15h00"><span>15h00</span></label></div></fieldset>
+    <label class="field"><span class="lab" style="display:block;margin:0 0 .5rem;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)">Votre nom</span><input name="nom" autocomplete="name" placeholder="Ex. Christelle"></label>
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Envoyer sur WhatsApp</button>
+    <p class="alt">Ou appelez : <a href="tel:+243819834589">+243 819 834 589</a></p>
+  </form>
+</section>
+
+<section class="pad" id="soins" aria-labelledby="t-s">
+  <div class="soins-in">
+    <div><h2 class="h2" id="t-s">Nos soins</h2><p class="sub">Hygiène et équipements modernes, pour toute la famille.</p></div>
+    <ul class="soins-list">
+      <li>Consultation<small>gratuite</small></li><li>Soins dentaires<small>caries, douleurs</small></li>
+      <li>Détartrage<small>gencives saines</small></li><li>Blanchiment<small>dents plus claires</small></li>
+      <li>Prothèses<small>dents manquantes</small></li><li>Appareils dentaires<small>dents mal alignées</small></li>
+      <li>Chirurgie dentaire<small>extractions</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pad quote" aria-label="Notre devise"><p>La confiance commence quand tu n'hésites plus à sourire.</p></section>
+
+<section class="pad contact" aria-labelledby="t-c">
+  <div>
+    <h2 class="h2" id="t-c">Nous trouver</h2>
+    <address>45, avenue Lisala, sur Gambela<br>Au sein de l'église CBFC Lisala, Kasa-Vubu<small>Repère : rond-point Force publique</small></address>
+    <div class="lines"><a href="https://wa.me/243819834589" target="_blank" rel="noopener"><small>WhatsApp</small>+243 819 834 589</a><a href="mailto:bilongipatrick@gmail.com"><small>E-mail</small>bilongipatrick@gmail.com</a><a href="https://www.facebook.com/Cliniquedentairelisala" target="_blank" rel="noopener"><small>Facebook</small>Clinique Dentaire Lisala</a></div>
+  </div>
+  <div class="mapbox" data-r><figure class="map"><iframe src="https://maps.google.com/maps?q=%C3%89glise+CBFC+Lisala%2C+avenue+Lisala%2C+Kasa-Vubu%2C+Kinshasa&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : Clinique Dentaire Lisala, Kasa-Vubu" allowfullscreen></iframe><a class="map-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=%C3%89glise+CBFC+Lisala%2C+avenue+Lisala%2C+Kasa-Vubu%2C+Kinshasa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Itinéraire</a></figure></div>
+</section>
+</main>
+<footer>
+  <span>© Clinique Dentaire Lisala · Kinshasa</span>
+  <span>Maquette Kitoko DevWork · photos de la page Facebook de la clinique</span>
+</footer>
+<div class="actionbar" id="actionbar">
+  <a class="btn sq" href="tel:+243819834589" aria-label="Appeler la clinique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <a class="btn" href="#rdv">Consultation gratuite</a>
+</div>
+<script src="../js/kit.js"></script>
+<script>
+(function(){
+kit.openStatus(kit.el('#st'),{0:[[480,960]],1:[[480,960]],2:[[480,960]],3:[[480,960]],4:[[480,960]],5:[[480,960]],6:[[480,960]]});
+  const f=kit.el('#f'), R={"j'ai mal à une dent": "soin", "mes dents sont jaunies": "blanchiment", "j'ai une dent cassée ou manquante": "prothèse", "mes dents sont mal alignées": "appareil dentaire", "mes gencives saignent": "détartrage", "je veux juste un contrôle": "contrôle"};
+  kit.days(kit.el('#jours'),{n:7});
+  function reco(){const s=R[f.sym.value];kit.el('#reco').innerHTML=s==='contrôle'?'Parfait : un <b>contrôle</b> pendant la consultation gratuite.':'Pendant la consultation gratuite, le dentiste vérifie et vous propose le bon soin (souvent : <b>'+s+'</b>).'}
+  reco(); kit.all('input[name=sym]',f).forEach(i=>i.addEventListener('change',reco));
+  kit.wa(f,'243819834589',()=>{const n=f.nom.value.trim();
+    return 'Mbote Clinique Dentaire Lisala ! Je souhaite une consultation : '+f.sym.value+'. Je viens '+f.jour.value+' vers '+f.heure.value+'.'+(n?' Mon nom : '+n+'.':'')});
+  kit.bar('#actionbar',['[data-hero] .ctas','#rdv']);
+  kit.mapSwitch(kit.el('.mapbox'));
+})();
+</script>
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/reveal.js"></script>
+</body>
+</html>
