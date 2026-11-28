@@ -19,7 +19,7 @@
 <style>
 @font-face{font-family:"Shrikhand";src:url(../fonts/shrikhand.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Figtree";src:url(../fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{
+:root{--map-accent:#a8123a;--map-line:#f3d3dc;
   --framboise:#a8123a; --framboise-deep:#7d0b2a; --rose:#f7d0da; --rose-soft:#fdf1f4;
   --choco:#2b1410; --choco-soft:#6b4a43; --or:#86600f; --blanc:#ffffff; --line:#f0d3db;
   --display:"Shrikhand", Georgia, serif; --body:"Figtree", system-ui, sans-serif;
@@ -145,6 +145,12 @@ footer{padding:1.4rem var(--pad);font-size:.82rem;color:var(--choco-soft);displa
   .lines{margin-top:0}
   footer{display:flex;justify-content:space-between}
 }
+/* carte */
+.map{position:relative;margin:1.2rem 0 0;border-radius:18px;overflow:hidden;border:1.5px solid var(--map-line,#ddd);background:#eef0ee;aspect-ratio:4/3}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-go{position:absolute;left:.7rem;bottom:.7rem;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .95rem;border-radius:12px;background:var(--map-accent,#222);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.map-go svg{width:16px;height:16px}
+@media (min-width:900px){.map{aspect-ratio:16/10}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -162,11 +168,11 @@ footer{padding:1.4rem var(--pad);font-size:.82rem;color:var(--choco-soft);displa
 
 <main>
 <section class="hero" aria-labelledby="t-hero">
-  <figure class="cake">
+  <figure class="cake" data-hero-media>
     <img src="img/number-cake.webp" width="784" height="842" fetchpriority="high" alt="Number cake garni de roses en crème rose et orange et de fraises, réalisé par Firenze">
     <figcaption class="tag"><strong>Firenze</strong><small>Number cake fruits rouges</small></figcaption>
   </figure>
-  <div class="txt">
+  <div class="txt" data-hero-txt>
     <h1 id="t-hero">Le gâteau de votre fête, <em>fait main à la Gombe.</em></h1>
     <p class="lede">Anniversaires, mariages, number cakes. Dites-nous l'occasion, on s'occupe du reste.</p>
     <div class="ctas">
@@ -251,11 +257,14 @@ footer{padding:1.4rem var(--pad);font-size:.82rem;color:var(--choco-soft);displa
   <div>
     <h2 id="t-visit">Nous trouver</h2>
     <address>62, avenue Tabu Ley (ex-Tombalbaye)<br>Gombe, Kinshasa</address>
+    <figure class="map" data-r>
+  <iframe src="https://maps.google.com/maps?q=Firenze+P%C3%A2tisserie%2C+62+avenue+Tabu+Ley%2C+Gombe%2C+Kinshasa&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : Firenze, 62 avenue Tabu Ley, Gombe" allowfullscreen></iframe>
+  <a class="map-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Firenze+P%C3%A2tisserie%2C+62+avenue+Tabu+Ley%2C+Gombe%2C+Kinshasa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Itinéraire</a>
+</figure>
   </div>
   <div class="lines">
     <a href="https://wa.me/243974486567" target="_blank" rel="noopener"><small>WhatsApp</small>+243 974 486 567</a>
     <a href="tel:+243999920009"><small>Téléphone</small>+243 999 920 009</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Firenze+P%C3%A2tisserie+62+avenue+Tombalbaye+Kinshasa" target="_blank" rel="noopener"><small>Itinéraire</small>Google Maps</a>
     <a href="https://www.facebook.com/firenzepatisserie243" target="_blank" rel="noopener"><small>Facebook</small>Firenze Pâtisserie</a>
   </div>
 </section>
@@ -304,5 +313,8 @@ footer{padding:1.4rem var(--pad);font-size:.82rem;color:var(--choco-soft);displa
   update();
 })();
 </script>
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/reveal.js"></script>
 </body>
 </html>

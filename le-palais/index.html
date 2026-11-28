@@ -19,7 +19,7 @@
 <style>
 @font-face{font-family:"Young Serif";src:url(../fonts/young-serif.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Albert Sans";src:url(../fonts/albert-sans.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{
+:root{--map-accent:#1d4a3a;--map-line:#d5e6e1;
   --nuit:#0f2a22; --palme:#1d4a3a; --palme-2:#2b6450; --bassin:#d7efec; --bassin-soft:#eef8f6;
   --laiton:#9a6f1c; --blanc:#ffffff; --texte:#21332d; --texte-2:#54685f; --line:#d5e6e1;
   --display:"Young Serif", Georgia, serif; --body:"Albert Sans", system-ui, sans-serif;
@@ -158,6 +158,12 @@ footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--texte-2);display:g
   .lines{margin-top:0}
   footer{display:flex;justify-content:space-between}
 }
+/* carte */
+.map{position:relative;margin:1.2rem 0 0;border-radius:18px;overflow:hidden;border:1.5px solid var(--map-line,#ddd);background:#eef0ee;aspect-ratio:4/3}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-go{position:absolute;left:.7rem;bottom:.7rem;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .95rem;border-radius:12px;background:var(--map-accent,#222);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.map-go svg{width:16px;height:16px}
+@media (min-width:900px){.map{aspect-ratio:16/10}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -175,11 +181,11 @@ footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--texte-2);display:g
 
 <main>
 <section class="hero" aria-labelledby="t-hero">
-  <figure>
+  <figure data-hero-media>
     <img src="img/grill.webp" width="784" height="981" fetchpriority="high" alt="Poulet grillé à la libanaise, frites, sauce à l'ail et cornichons, servi sur une table du jardin">
     <figcaption>Servi au jardin, à Ngaliema</figcaption>
   </figure>
-  <div class="txt">
+  <div class="txt" data-hero-txt>
     <h1 id="t-hero">Liban, Japon, Italie. <span>Sous les palmiers de l'OUA.</span></h1>
     <p class="lede">Mezzés, sushis et grillades, servis au jardin au bord de la piscine.</p>
     <div class="ctas">
@@ -264,12 +270,15 @@ footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--texte-2);display:g
   <div>
     <h2 id="t-contact">Nous trouver</h2>
     <address>7, avenue Colonel de l'OUA<br>Ngaliema, Kinshasa</address>
+    <figure class="map" data-r>
+  <iframe src="https://maps.google.com/maps?q=Le+Palais+Restaurant%2C+7+avenue+Colonel+de+l%27OUA%2C+Ngaliema%2C+Kinshasa&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : Le Palais, 7 avenue Colonel de l'OUA, Ngaliema" allowfullscreen></iframe>
+  <a class="map-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=Le+Palais+Restaurant%2C+7+avenue+Colonel+de+l%27OUA%2C+Ngaliema%2C+Kinshasa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Itinéraire</a>
+</figure>
   </div>
   <div class="lines">
     <a href="tel:+243899111111"><small>Réservations</small>+243 899 111 111</a>
     <a href="https://wa.me/243900343434" target="_blank" rel="noopener"><small>WhatsApp & livraison</small>+243 900 343 434</a>
     <a href="https://wa.me/243903033333" target="_blank" rel="noopener"><small>WhatsApp</small>+243 903 033 333</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=Le+Palais+Restaurant+7+avenue+Colonel+OUA+Kinshasa" target="_blank" rel="noopener"><small>Itinéraire</small>Google Maps</a>
     <a href="mailto:lepalaisrestaurant@gmail.com"><small>E-mail</small>lepalaisrestaurant@gmail.com</a>
   </div>
 </section>
@@ -306,5 +315,8 @@ footer{padding:1.3rem var(--pad);font-size:.82rem;color:var(--texte-2);display:g
   if('IntersectionObserver' in window){const seen=new Set();bar.classList.add('away');const io=new IntersectionObserver(es=>{es.forEach(en=>en.isIntersecting?seen.add(en.target):seen.delete(en.target));bar.classList.toggle('away',seen.size>0)},{threshold:.15});io.observe(document.querySelector('.hero .ctas'));io.observe(document.getElementById('reserver'))}
 })();
 </script>
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/reveal.js"></script>
 </body>
 </html>

@@ -18,7 +18,7 @@
 <link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Archivo";src:url(../fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{
+:root{--map-accent:#1f2226;--map-line:#c6c9c4;
   --pierre:#f1f2f0; --pierre-2:#dfe1dd; --blanc:#ffffff; --anthra:#1f2226; --anthra-2:#4a4e55;
   --chene:#a88763; --chene-clair:#d9c6ae; --led:#f0b429;
   --font:"Archivo", system-ui, sans-serif;
@@ -157,6 +157,12 @@ footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--ant
   .actionbar .wa{flex:0 0 52px;padding:0;background:var(--pierre);color:var(--anthra)}
   .actionbar.away{transform:translateY(120%)}
 }
+/* carte */
+.map{position:relative;margin:1.2rem 0 0;border-radius:18px;overflow:hidden;border:1.5px solid var(--map-line,#ddd);background:#eef0ee;aspect-ratio:4/3}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-go{position:absolute;left:.7rem;bottom:.7rem;display:inline-flex;align-items:center;gap:.4rem;padding:.6rem .95rem;border-radius:12px;background:var(--map-accent,#222);color:#fff;font-weight:700;font-size:.92rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.map-go svg{width:16px;height:16px}
+@media (min-width:900px){.map{aspect-ratio:16/10}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -174,7 +180,7 @@ footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--ant
 
 <main>
 <section class="hero" aria-labelledby="t-hero">
-  <div>
+  <div data-hero-txt>
     <h1 id="t-hero">Le neuf haut de gamme, au cœur de la Gombe.</h1>
     <p class="lede">Appartements de 2 à 4 chambres, livrés finis : plafonds lumineux, cuisines équipées, rangements sur mesure.</p>
     <div class="ctas">
@@ -187,7 +193,7 @@ footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--ant
       <div><strong>18 000</strong>abonnés Facebook</div>
     </div>
   </div>
-  <figure class="cove">
+  <figure class="cove" data-hero-media>
     <img src="img/sejour-marbre.webp" width="784" height="588" alt="Salle à manger avec table en marbre blanc sous un plafond à éclairage indirect doré">
     <figcaption>Salle à manger, appartement neuf à la Gombe · photo G-Business Immo</figcaption>
   </figure>
@@ -241,6 +247,10 @@ footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--ant
       <a href="https://wa.me/243899350134" target="_blank" rel="noopener">+243 899 350 134</a> · <a href="tel:+243825077738">+243 825 077 738</a><br>
       <a href="https://www.instagram.com/g_business_immo/" target="_blank" rel="noopener">@g_business_immo</a>
     </address>
+    <figure class="map" data-r>
+  <iframe src="https://maps.google.com/maps?q=75A+avenue+Ngongo+Lutete%2C+Gombe%2C+Kinshasa&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Carte : G-Business Immo, 75A avenue Ngongo Lutete, Gombe" allowfullscreen></iframe>
+  <a class="map-go" href="https://www.google.com/maps/dir/?api=1&amp;destination=75A+avenue+Ngongo+Lutete%2C+Gombe%2C+Kinshasa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Itinéraire</a>
+</figure>
   </div>
   <form id="form-rdv">
     <div class="q"><span id="l-type">Je cherche</span>
@@ -315,5 +325,8 @@ footer{padding:1.3rem clamp(1.25rem,4vw,3.5rem);font-size:.85rem;color:var(--ant
   if('IntersectionObserver' in window){const seen=new Set();bar.classList.add('away');const io=new IntersectionObserver(es=>{es.forEach(en=>en.isIntersecting?seen.add(en.target):seen.delete(en.target));bar.classList.toggle('away',seen.size>0)},{threshold:.15});io.observe(document.querySelector('.hero .ctas'));io.observe(document.getElementById('rdv'))}
 })();
 </script>
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/reveal.js"></script>
 </body>
 </html>
